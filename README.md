@@ -1,2 +1,2 @@
-# NAME:
-# STUDENT ID:
+# NAME:นรากร สมอหมอบ
+# STUDENT ID:690610698
